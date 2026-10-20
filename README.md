@@ -7,7 +7,7 @@ This is my first git repository
 
 **stream** : PCMB 11th runing 
 
-**learing** : python and github
+**learning** : python and github
 
 **Goal**: skill developing
 
